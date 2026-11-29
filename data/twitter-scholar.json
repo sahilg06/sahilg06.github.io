@@ -4,8 +4,8 @@
     "handle": "@vibespersecond",
     "affiliation": "ML Researcher · ex-Google DeepMind (Veo, Gemini), Adobe Research · IIT Roorkee",
     "verified_domain": "sahilg06.github.io",
-    "followers": 2494,
-    "following": 626,
+    "followers": 2496,
+    "following": 641,
     "joined": "Dec 2022",
     "avatar": "./img/sahil_goyal.png",
     "x_url": "https://x.com/vibespersecond",
@@ -19,7 +19,7 @@
     ],
     "citation_formula": "Likes + 2×Bookmarks + 3×Reposts + 2×Replies"
   },
-  "last_synced": "2026-11-28T23:50:41Z",
+  "last_synced": "2026-11-29T07:47:35Z",
   "tweets": [
     {
       "id": "2098413758154740039",
@@ -167,14 +167,14 @@
       "thread_ids": [],
       "thread_count": 1,
       "metrics": {
-        "likes": 554,
+        "likes": 551,
         "reposts": 12,
         "replies": 12,
         "quotes": 3,
         "bookmarks": 92,
         "views": 48796
       },
-      "citations": 804
+      "citations": 801
     },
     {
       "id": "2105209665521139835",
@@ -281,14 +281,14 @@
       "thread_ids": [],
       "thread_count": 1,
       "metrics": {
-        "likes": 83,
+        "likes": 82,
         "reposts": 14,
         "replies": 9,
         "quotes": 7,
         "bookmarks": 71,
         "views": 19345
       },
-      "citations": 299
+      "citations": 298
     },
     {
       "id": "1945185100947448088",
@@ -309,14 +309,14 @@
       "thread_ids": [],
       "thread_count": 1,
       "metrics": {
-        "likes": 181,
+        "likes": 182,
         "reposts": 2,
         "replies": 3,
         "quotes": 0,
         "bookmarks": 28,
-        "views": 5698
+        "views": 5726
       },
-      "citations": 249
+      "citations": 250
     },
     {
       "id": "2086456634545754291",
@@ -369,10 +369,10 @@
         "reposts": 3,
         "replies": 7,
         "quotes": 1,
-        "bookmarks": 19,
-        "views": 4104
+        "bookmarks": 20,
+        "views": 4474
       },
-      "citations": 181
+      "citations": 183
     },
     {
       "id": "1943952405315695087",
@@ -782,6 +782,34 @@
       "citations": 50
     },
     {
+      "id": "2126698807190564980",
+      "title": "London made me more independent in a couple of weeks than Bangalore did in a couple of years.",
+      "text": "London made me more independent in a couple of weeks than Bangalore did in a couple of years.",
+      "created_at": "2026-11-28T15:24:42Z",
+      "year": 2026,
+      "month": "Nov 2026",
+      "url": "https://x.com/vibespersecond/status/2126698807190564980",
+      "external_urls": [],
+      "category": "AI Commentary & Reflections",
+      "archetype": "Personal Reflection & Researcher Life",
+      "has_media": false,
+      "media_url": "",
+      "is_quote": false,
+      "coauthors": [],
+      "pinned": false,
+      "thread_ids": [],
+      "thread_count": 1,
+      "metrics": {
+        "likes": 40,
+        "reposts": 0,
+        "replies": 4,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 1050
+      },
+      "citations": 48
+    },
+    {
       "id": "2109559487468347678",
       "title": "The happiest people are either building obsessively or completely content with the ordinary. Pain lives in…",
       "text": "The happiest people are either building obsessively or completely content with the ordinary. Pain lives in the middle ground.",
@@ -864,34 +892,6 @@
       "citations": 46
     },
     {
-      "id": "2126698807190564980",
-      "title": "London made me more independent in a couple of weeks than Bangalore did in a couple of years.",
-      "text": "London made me more independent in a couple of weeks than Bangalore did in a couple of years.",
-      "created_at": "2026-11-28T15:24:42Z",
-      "year": 2026,
-      "month": "Nov 2026",
-      "url": "https://x.com/vibespersecond/status/2126698807190564980",
-      "external_urls": [],
-      "category": "AI Commentary & Reflections",
-      "archetype": "Personal Reflection & Researcher Life",
-      "has_media": false,
-      "media_url": "",
-      "is_quote": false,
-      "coauthors": [],
-      "pinned": false,
-      "thread_ids": [],
-      "thread_count": 1,
-      "metrics": {
-        "likes": 38,
-        "reposts": 0,
-        "replies": 3,
-        "quotes": 0,
-        "bookmarks": 0,
-        "views": 1050
-      },
-      "citations": 44
-    },
-    {
       "id": "2114634405520326738",
       "title": "do you remember pytorch forums? legend",
       "text": "do you remember pytorch forums? legend",
@@ -938,14 +938,14 @@
       "thread_ids": [],
       "thread_count": 1,
       "metrics": {
-        "likes": 31,
+        "likes": 30,
         "reposts": 0,
         "replies": 2,
         "quotes": 0,
         "bookmarks": 4,
         "views": 1048
       },
-      "citations": 43
+      "citations": 42
     },
     {
       "id": "2111391758244622442",
@@ -1052,14 +1052,14 @@
       "thread_ids": [],
       "thread_count": 1,
       "metrics": {
-        "likes": 28,
+        "likes": 27,
         "reposts": 0,
         "replies": 1,
         "quotes": 0,
         "bookmarks": 4,
         "views": 874
       },
-      "citations": 38
+      "citations": 37
     },
     {
       "id": "2116226971973927033",
@@ -1661,6 +1661,34 @@
       "citations": 20
     },
     {
+      "id": "2126697977179951449",
+      "title": "paid 20 pounds for a beard trim today. for my own mental health I no longer convert pounds to rupees.",
+      "text": "paid 20 pounds for a beard trim today. for my own mental health I no longer convert pounds to rupees.",
+      "created_at": "2026-11-28T15:21:24Z",
+      "year": 2026,
+      "month": "Nov 2026",
+      "url": "https://x.com/vibespersecond/status/2126697977179951449",
+      "external_urls": [],
+      "category": "AI Commentary & Reflections",
+      "archetype": "Personal Reflection & Researcher Life",
+      "has_media": false,
+      "media_url": "",
+      "is_quote": false,
+      "coauthors": [],
+      "pinned": false,
+      "thread_ids": [],
+      "thread_count": 1,
+      "metrics": {
+        "likes": 17,
+        "reposts": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 440
+      },
+      "citations": 19
+    },
+    {
       "id": "2115421200021381328",
       "title": "This is how I used to pitch startups on linkedin for opportunities during my undergrad days.",
       "text": "This is how I used to pitch startups on linkedin for opportunities during my undergrad days.",
@@ -1773,34 +1801,6 @@
         "views": 963
       },
       "citations": 18
-    },
-    {
-      "id": "2126697977179951449",
-      "title": "paid 20 pounds for a beard trim today. for my own mental health I no longer convert pounds to rupees.",
-      "text": "paid 20 pounds for a beard trim today. for my own mental health I no longer convert pounds to rupees.",
-      "created_at": "2026-11-28T15:21:24Z",
-      "year": 2026,
-      "month": "Nov 2026",
-      "url": "https://x.com/vibespersecond/status/2126697977179951449",
-      "external_urls": [],
-      "category": "AI Commentary & Reflections",
-      "archetype": "Personal Reflection & Researcher Life",
-      "has_media": false,
-      "media_url": "",
-      "is_quote": false,
-      "coauthors": [],
-      "pinned": false,
-      "thread_ids": [],
-      "thread_count": 1,
-      "metrics": {
-        "likes": 15,
-        "reposts": 0,
-        "replies": 1,
-        "quotes": 0,
-        "bookmarks": 0,
-        "views": 440
-      },
-      "citations": 17
     },
     {
       "id": "2125205619464368188",
@@ -4007,6 +4007,34 @@
         "views": 180
       },
       "citations": 5
+    },
+    {
+      "id": "2126841552148598785",
+      "title": "Neon is grilling me.",
+      "text": "Neon is grilling me.",
+      "created_at": "2026-11-29T00:51:55Z",
+      "year": 2026,
+      "month": "Nov 2026",
+      "url": "https://x.com/vibespersecond/status/2126841552148598785",
+      "external_urls": [],
+      "category": "AI Commentary & Reflections",
+      "archetype": "Personal Reflection & Researcher Life",
+      "has_media": false,
+      "media_url": "",
+      "is_quote": false,
+      "coauthors": [],
+      "pinned": false,
+      "thread_ids": [],
+      "thread_count": 1,
+      "metrics": {
+        "likes": 4,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 150
+      },
+      "citations": 4
     },
     {
       "id": "2121972756472607200",
