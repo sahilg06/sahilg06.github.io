@@ -19,7 +19,7 @@
     ],
     "citation_formula": "Likes + 2×Bookmarks + 3×Reposts + 2×Replies"
   },
-  "last_synced": "2026-11-30T14:08:40Z",
+  "last_synced": "2026-12-01T05:58:45Z",
   "tweets": [
     {
       "id": "2098413758154740039",
@@ -137,14 +137,14 @@
       "thread_ids": [],
       "thread_count": 1,
       "metrics": {
-        "likes": 798,
+        "likes": 796,
         "reposts": 0,
         "replies": 49,
         "quotes": 0,
         "bookmarks": 0,
         "views": 17410
       },
-      "citations": 896
+      "citations": 894
     },
     {
       "id": "1917985915458474258",
@@ -247,14 +247,14 @@
       "thread_ids": [],
       "thread_count": 1,
       "metrics": {
-        "likes": 329,
+        "likes": 328,
         "reposts": 0,
         "replies": 2,
         "quotes": 0,
         "bookmarks": 0,
         "views": 1800
       },
-      "citations": 333
+      "citations": 332
     },
     {
       "id": "1888616302777974970",
@@ -728,34 +728,6 @@
       "citations": 54
     },
     {
-      "id": "2118633461389099170",
-      "title": "First Patent Award from Google (2025)",
-      "text": "See what I found. First patent award from Google. Its from 2025. My parents think I did some groundbreaking invention. tbh I am not going to correct them lol.",
-      "created_at": "2026-11-06T09:15:54Z",
-      "year": 2026,
-      "month": "Nov 2026",
-      "url": "https://x.com/vibespersecond/status/2118633461389099170",
-      "external_urls": [],
-      "category": "Paper Releases & Conferences",
-      "archetype": "Research Milestone & Conference Update",
-      "has_media": true,
-      "media_url": "https://pbs.twimg.com/media/HWblFsSbUAAn_tY.jpg",
-      "is_quote": false,
-      "coauthors": [],
-      "pinned": false,
-      "thread_ids": [],
-      "thread_count": 1,
-      "metrics": {
-        "likes": 48,
-        "reposts": 1,
-        "replies": 1,
-        "quotes": 0,
-        "bookmarks": 0,
-        "views": 584
-      },
-      "citations": 53
-    },
-    {
       "id": "1945592455274856757",
       "title": "What do you see? I see swag-spree! — #ICML2025",
       "text": "What do you see? I see swag-spree!\n#ICML2025",
@@ -782,6 +754,34 @@
         "views": 1278
       },
       "citations": 53
+    },
+    {
+      "id": "2118633461389099170",
+      "title": "First Patent Award from Google (2025)",
+      "text": "See what I found. First patent award from Google. Its from 2025. My parents think I did some groundbreaking invention. tbh I am not going to correct them lol.",
+      "created_at": "2026-11-06T09:15:54Z",
+      "year": 2026,
+      "month": "Nov 2026",
+      "url": "https://x.com/vibespersecond/status/2118633461389099170",
+      "external_urls": [],
+      "category": "Paper Releases & Conferences",
+      "archetype": "Research Milestone & Conference Update",
+      "has_media": true,
+      "media_url": "https://pbs.twimg.com/media/HWblFsSbUAAn_tY.jpg",
+      "is_quote": false,
+      "coauthors": [],
+      "pinned": false,
+      "thread_ids": [],
+      "thread_count": 1,
+      "metrics": {
+        "likes": 47,
+        "reposts": 1,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 584
+      },
+      "citations": 52
     },
     {
       "id": "2107480811704652168",
@@ -1603,34 +1603,6 @@
       "citations": 21
     },
     {
-      "id": "2123755662224007583",
-      "title": "I think I need to work on my memory before agent's memory.",
-      "text": "I think I need to work on my memory before agent's memory.",
-      "created_at": "2026-11-20T12:29:42Z",
-      "year": 2026,
-      "month": "Nov 2026",
-      "url": "https://x.com/vibespersecond/status/2123755662224007583",
-      "external_urls": [],
-      "category": "AI Commentary & Reflections",
-      "archetype": "Personal Reflection & Researcher Life",
-      "has_media": false,
-      "media_url": "",
-      "is_quote": false,
-      "coauthors": [],
-      "pinned": false,
-      "thread_ids": [],
-      "thread_count": 1,
-      "metrics": {
-        "likes": 20,
-        "reposts": 0,
-        "replies": 0,
-        "quotes": 0,
-        "bookmarks": 0,
-        "views": 450
-      },
-      "citations": 20
-    },
-    {
       "id": "2116082757315268950",
       "title": "Opus 5.5 quota in Antigravity on the Google AI Pro plan is basically a formality lol. Even on medium…",
       "text": "Opus 5.5 quota in Antigravity on the Google AI Pro plan is basically a formality lol. Even on medium thinking, it doesn't survive a single prompt.\n\nwe're back to 3.8 Flash after exhausting Argon and Opus.",
@@ -1687,6 +1659,34 @@
         "views": 482
       },
       "citations": 20
+    },
+    {
+      "id": "2123755662224007583",
+      "title": "I think I need to work on my memory before agent's memory.",
+      "text": "I think I need to work on my memory before agent's memory.",
+      "created_at": "2026-11-20T12:29:42Z",
+      "year": 2026,
+      "month": "Nov 2026",
+      "url": "https://x.com/vibespersecond/status/2123755662224007583",
+      "external_urls": [],
+      "category": "AI Commentary & Reflections",
+      "archetype": "Personal Reflection & Researcher Life",
+      "has_media": false,
+      "media_url": "",
+      "is_quote": false,
+      "coauthors": [],
+      "pinned": false,
+      "thread_ids": [],
+      "thread_count": 1,
+      "metrics": {
+        "likes": 19,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 450
+      },
+      "citations": 19
     },
     {
       "id": "2115421200021381328",
