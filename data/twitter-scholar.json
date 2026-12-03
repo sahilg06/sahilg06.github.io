@@ -19,7 +19,7 @@
     ],
     "citation_formula": "Likes + 2×Bookmarks + 3×Reposts + 2×Replies"
   },
-  "last_synced": "2026-12-02T03:17:03Z",
+  "last_synced": "2026-12-03T02:51:27Z",
   "tweets": [
     {
       "id": "2098413758154740039",
@@ -137,14 +137,14 @@
       "thread_ids": [],
       "thread_count": 1,
       "metrics": {
-        "likes": 794,
+        "likes": 797,
         "reposts": 0,
         "replies": 49,
         "quotes": 0,
         "bookmarks": 0,
         "views": 17410
       },
-      "citations": 892
+      "citations": 895
     },
     {
       "id": "1917985915458474258",
@@ -247,14 +247,14 @@
       "thread_ids": [],
       "thread_count": 1,
       "metrics": {
-        "likes": 327,
+        "likes": 328,
         "reposts": 0,
         "replies": 2,
         "quotes": 0,
         "bookmarks": 0,
         "views": 1800
       },
-      "citations": 331
+      "citations": 332
     },
     {
       "id": "1888616302777974970",
@@ -365,14 +365,14 @@
       "thread_ids": [],
       "thread_count": 1,
       "metrics": {
-        "likes": 118,
+        "likes": 119,
         "reposts": 3,
         "replies": 7,
         "quotes": 1,
         "bookmarks": 20,
         "views": 4474
       },
-      "citations": 183
+      "citations": 184
     },
     {
       "id": "1943952405315695087",
@@ -2307,6 +2307,34 @@
       "citations": 13
     },
     {
+      "id": "2128130205231219040",
+      "title": "This time Neon is grilling for flat-hunting in London.",
+      "text": "This time Neon is grilling for flat-hunting in London.",
+      "created_at": "2026-12-02T14:12:34Z",
+      "year": 2026,
+      "month": "Dec 2026",
+      "url": "https://x.com/vibespersecond/status/2128130205231219040",
+      "external_urls": [],
+      "category": "AI Commentary & Reflections",
+      "archetype": "Personal Reflection & Researcher Life",
+      "has_media": false,
+      "media_url": "",
+      "is_quote": false,
+      "coauthors": [],
+      "pinned": false,
+      "thread_ids": [],
+      "thread_count": 1,
+      "metrics": {
+        "likes": 12,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 360
+      },
+      "citations": 12
+    },
+    {
       "id": "2114985725183881626",
       "title": "60k Voluntary Exit Offers from Microsoft?",
       "text": "60k voluntary exit offers from Microsoft?",
@@ -2471,6 +2499,34 @@
         "views": 258
       },
       "citations": 10
+    },
+    {
+      "id": "2126841552148598785",
+      "title": "Neon is grilling me.",
+      "text": "Neon is grilling me.",
+      "created_at": "2026-11-29T00:51:55Z",
+      "year": 2026,
+      "month": "Nov 2026",
+      "url": "https://x.com/vibespersecond/status/2126841552148598785",
+      "external_urls": [],
+      "category": "AI Commentary & Reflections",
+      "archetype": "Personal Reflection & Researcher Life",
+      "has_media": false,
+      "media_url": "",
+      "is_quote": false,
+      "coauthors": [],
+      "pinned": false,
+      "thread_ids": [],
+      "thread_count": 1,
+      "metrics": {
+        "likes": 9,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 150
+      },
+      "citations": 9
     },
     {
       "id": "2116818375158755690",
@@ -2760,34 +2816,6 @@
         "views": 230
       },
       "citations": 9
-    },
-    {
-      "id": "2126841552148598785",
-      "title": "Neon is grilling me.",
-      "text": "Neon is grilling me.",
-      "created_at": "2026-11-29T00:51:55Z",
-      "year": 2026,
-      "month": "Nov 2026",
-      "url": "https://x.com/vibespersecond/status/2126841552148598785",
-      "external_urls": [],
-      "category": "AI Commentary & Reflections",
-      "archetype": "Personal Reflection & Researcher Life",
-      "has_media": false,
-      "media_url": "",
-      "is_quote": false,
-      "coauthors": [],
-      "pinned": false,
-      "thread_ids": [],
-      "thread_count": 1,
-      "metrics": {
-        "likes": 8,
-        "reposts": 0,
-        "replies": 0,
-        "quotes": 0,
-        "bookmarks": 0,
-        "views": 150
-      },
-      "citations": 8
     },
     {
       "id": "2119330870226251892",
