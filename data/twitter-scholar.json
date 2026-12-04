@@ -4,7 +4,7 @@
     "handle": "@vibespersecond",
     "affiliation": "ML Researcher · ex-Google DeepMind (Veo, Gemini), Adobe Research · IIT Roorkee",
     "verified_domain": "sahilg06.github.io",
-    "followers": 2520,
+    "followers": 2535,
     "following": 641,
     "joined": "Dec 2022",
     "avatar": "./img/sahil_goyal.png",
@@ -19,7 +19,7 @@
     ],
     "citation_formula": "Likes + 2×Bookmarks + 3×Reposts + 2×Replies"
   },
-  "last_synced": "2026-12-04T04:39:58Z",
+  "last_synced": "2026-12-04T15:11:44Z",
   "tweets": [
     {
       "id": "2098413758154740039",
@@ -137,14 +137,14 @@
       "thread_ids": [],
       "thread_count": 1,
       "metrics": {
-        "likes": 796,
+        "likes": 795,
         "reposts": 0,
         "replies": 49,
         "quotes": 0,
         "bookmarks": 0,
         "views": 17410
       },
-      "citations": 894
+      "citations": 893
     },
     {
       "id": "1917985915458474258",
@@ -718,14 +718,14 @@
       "thread_ids": [],
       "thread_count": 1,
       "metrics": {
-        "likes": 44,
+        "likes": 45,
         "reposts": 0,
         "replies": 5,
         "quotes": 0,
         "bookmarks": 0,
         "views": 1050
       },
-      "citations": 54
+      "citations": 55
     },
     {
       "id": "2118633461389099170",
@@ -994,14 +994,14 @@
       "thread_ids": [],
       "thread_count": 1,
       "metrics": {
-        "likes": 34,
+        "likes": 35,
         "reposts": 0,
         "replies": 2,
         "quotes": 0,
         "bookmarks": 0,
         "views": 790
       },
-      "citations": 38
+      "citations": 39
     },
     {
       "id": "2111723784340398429",
@@ -1915,6 +1915,34 @@
       "citations": 16
     },
     {
+      "id": "2128130205231219040",
+      "title": "This time Neon is grilling for flat-hunting in London.",
+      "text": "This time Neon is grilling for flat-hunting in London.",
+      "created_at": "2026-12-02T14:12:34Z",
+      "year": 2026,
+      "month": "Dec 2026",
+      "url": "https://x.com/vibespersecond/status/2128130205231219040",
+      "external_urls": [],
+      "category": "AI Commentary & Reflections",
+      "archetype": "Personal Reflection & Researcher Life",
+      "has_media": false,
+      "media_url": "",
+      "is_quote": false,
+      "coauthors": [],
+      "pinned": false,
+      "thread_ids": [],
+      "thread_count": 1,
+      "metrics": {
+        "likes": 15,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 360
+      },
+      "citations": 15
+    },
+    {
       "id": "2126339316033184130",
       "title": "my swarm is swarming.",
       "text": "my swarm is swarming.",
@@ -2025,34 +2053,6 @@
         "views": 308
       },
       "citations": 15
-    },
-    {
-      "id": "2128130205231219040",
-      "title": "This time Neon is grilling for flat-hunting in London.",
-      "text": "This time Neon is grilling for flat-hunting in London.",
-      "created_at": "2026-12-02T14:12:34Z",
-      "year": 2026,
-      "month": "Dec 2026",
-      "url": "https://x.com/vibespersecond/status/2128130205231219040",
-      "external_urls": [],
-      "category": "AI Commentary & Reflections",
-      "archetype": "Personal Reflection & Researcher Life",
-      "has_media": false,
-      "media_url": "",
-      "is_quote": false,
-      "coauthors": [],
-      "pinned": false,
-      "thread_ids": [],
-      "thread_count": 1,
-      "metrics": {
-        "likes": 14,
-        "reposts": 0,
-        "replies": 0,
-        "quotes": 0,
-        "bookmarks": 0,
-        "views": 360
-      },
-      "citations": 14
     },
     {
       "id": "2124875880988119060",
@@ -5727,6 +5727,34 @@
       "citations": 1
     },
     {
+      "id": "2115816271279542548",
+      "title": "@tiabirdwatch Already did :)",
+      "text": "@tiabirdwatch Already did :)",
+      "created_at": "2026-10-29T14:41:23Z",
+      "year": 2026,
+      "month": "Oct 2026",
+      "url": "https://x.com/vibespersecond/status/2115816271279542548",
+      "external_urls": [],
+      "category": "AI Commentary & Reflections",
+      "archetype": "Personal Reflection & Researcher Life",
+      "has_media": false,
+      "media_url": "",
+      "is_quote": false,
+      "coauthors": [],
+      "pinned": false,
+      "thread_ids": [],
+      "thread_count": 1,
+      "metrics": {
+        "likes": 1,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 150
+      },
+      "citations": 1
+    },
+    {
       "id": "2115750894784659662",
       "title": "@__acbraingenome Thanks Anusha :)",
       "text": "@__acbraingenome Thanks Anusha :)",
@@ -6116,34 +6144,6 @@
         "views": 180
       },
       "citations": 1
-    },
-    {
-      "id": "2115816271279542548",
-      "title": "@tiabirdwatch Already did :)",
-      "text": "@tiabirdwatch Already did :)",
-      "created_at": "2026-10-29T14:41:23Z",
-      "year": 2026,
-      "month": "Oct 2026",
-      "url": "https://x.com/vibespersecond/status/2115816271279542548",
-      "external_urls": [],
-      "category": "AI Commentary & Reflections",
-      "archetype": "Personal Reflection & Researcher Life",
-      "has_media": false,
-      "media_url": "",
-      "is_quote": false,
-      "coauthors": [],
-      "pinned": false,
-      "thread_ids": [],
-      "thread_count": 1,
-      "metrics": {
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "quotes": 0,
-        "bookmarks": 0,
-        "views": 150
-      },
-      "citations": 0
     },
     {
       "id": "2115750713259422104",
