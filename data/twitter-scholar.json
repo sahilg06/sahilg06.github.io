@@ -19,7 +19,7 @@
     ],
     "citation_formula": "Likes + 2×Bookmarks + 3×Reposts + 2×Replies"
   },
-  "last_synced": "2026-12-09T05:58:23Z",
+  "last_synced": "2026-12-09T21:29:52Z",
   "tweets": [
     {
       "id": "2098413758154740039",
@@ -137,14 +137,14 @@
       "thread_ids": [],
       "thread_count": 1,
       "metrics": {
-        "likes": 795,
+        "likes": 796,
         "reposts": 0,
         "replies": 49,
         "quotes": 0,
         "bookmarks": 0,
         "views": 17410
       },
-      "citations": 893
+      "citations": 894
     },
     {
       "id": "1917985915458474258",
@@ -1058,6 +1058,34 @@
         "views": 1258
       },
       "citations": 38
+    },
+    {
+      "id": "2130673107748995522",
+      "title": "Current wfh setup :)",
+      "text": "Current wfh setup :)",
+      "created_at": "2026-12-09T14:37:09Z",
+      "year": 2026,
+      "month": "Dec 2026",
+      "url": "https://x.com/vibespersecond/status/2130673107748995522",
+      "external_urls": [],
+      "category": "AI Commentary & Reflections",
+      "archetype": "Personal Reflection & Researcher Life",
+      "has_media": true,
+      "media_url": "https://pbs.twimg.com/media/HZGrqFMWwAIqLgZ.jpg",
+      "is_quote": false,
+      "coauthors": [],
+      "pinned": false,
+      "thread_ids": [],
+      "thread_count": 1,
+      "metrics": {
+        "likes": 35,
+        "reposts": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 1100
+      },
+      "citations": 37
     },
     {
       "id": "1918365837683265630",
@@ -2527,6 +2555,34 @@
         "views": 286
       },
       "citations": 11
+    },
+    {
+      "id": "2130669689277985100",
+      "title": "wfh means I can speak to antigravity",
+      "text": "wfh means I can speak to antigravity",
+      "created_at": "2026-12-09T14:23:34Z",
+      "year": 2026,
+      "month": "Dec 2026",
+      "url": "https://x.com/vibespersecond/status/2130669689277985100",
+      "external_urls": [],
+      "category": "AI Commentary & Reflections",
+      "archetype": "Personal Reflection & Researcher Life",
+      "has_media": false,
+      "media_url": "",
+      "is_quote": false,
+      "coauthors": [],
+      "pinned": false,
+      "thread_ids": [],
+      "thread_count": 1,
+      "metrics": {
+        "likes": 10,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 300
+      },
+      "citations": 10
     },
     {
       "id": "2119070347102478661",
