@@ -4,7 +4,7 @@
     "handle": "@vibespersecond",
     "affiliation": "ML Researcher · ex-Google DeepMind (Veo, Gemini), Adobe Research · IIT Roorkee",
     "verified_domain": "sahilg06.github.io",
-    "followers": 2541,
+    "followers": 2546,
     "following": 641,
     "joined": "Dec 2022",
     "avatar": "./img/sahil_goyal.png",
@@ -19,7 +19,7 @@
     ],
     "citation_formula": "Likes + 2×Bookmarks + 3×Reposts + 2×Replies"
   },
-  "last_synced": "2026-12-09T21:29:52Z",
+  "last_synced": "2026-12-10T14:42:09Z",
   "tweets": [
     {
       "id": "2098413758154740039",
@@ -137,14 +137,14 @@
       "thread_ids": [],
       "thread_count": 1,
       "metrics": {
-        "likes": 796,
+        "likes": 795,
         "reposts": 0,
         "replies": 49,
         "quotes": 0,
         "bookmarks": 0,
         "views": 17410
       },
-      "citations": 894
+      "citations": 893
     },
     {
       "id": "1917985915458474258",
@@ -247,14 +247,14 @@
       "thread_ids": [],
       "thread_count": 1,
       "metrics": {
-        "likes": 327,
+        "likes": 326,
         "reposts": 0,
         "replies": 2,
         "quotes": 0,
         "bookmarks": 0,
         "views": 1800
       },
-      "citations": 331
+      "citations": 330
     },
     {
       "id": "1888616302777974970",
@@ -756,6 +756,34 @@
       "citations": 55
     },
     {
+      "id": "2130673107748995522",
+      "title": "Current wfh setup :)",
+      "text": "Current wfh setup :)",
+      "created_at": "2026-12-09T14:37:09Z",
+      "year": 2026,
+      "month": "Dec 2026",
+      "url": "https://x.com/vibespersecond/status/2130673107748995522",
+      "external_urls": [],
+      "category": "AI Commentary & Reflections",
+      "archetype": "Personal Reflection & Researcher Life",
+      "has_media": true,
+      "media_url": "https://pbs.twimg.com/media/HZGrqFMWwAIqLgZ.jpg",
+      "is_quote": false,
+      "coauthors": [],
+      "pinned": false,
+      "thread_ids": [],
+      "thread_count": 1,
+      "metrics": {
+        "likes": 50,
+        "reposts": 0,
+        "replies": 2,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 1100
+      },
+      "citations": 54
+    },
+    {
       "id": "1945592455274856757",
       "title": "What do you see? I see swag-spree! — #ICML2025",
       "text": "What do you see? I see swag-spree!\n#ICML2025",
@@ -1058,34 +1086,6 @@
         "views": 1258
       },
       "citations": 38
-    },
-    {
-      "id": "2130673107748995522",
-      "title": "Current wfh setup :)",
-      "text": "Current wfh setup :)",
-      "created_at": "2026-12-09T14:37:09Z",
-      "year": 2026,
-      "month": "Dec 2026",
-      "url": "https://x.com/vibespersecond/status/2130673107748995522",
-      "external_urls": [],
-      "category": "AI Commentary & Reflections",
-      "archetype": "Personal Reflection & Researcher Life",
-      "has_media": true,
-      "media_url": "https://pbs.twimg.com/media/HZGrqFMWwAIqLgZ.jpg",
-      "is_quote": false,
-      "coauthors": [],
-      "pinned": false,
-      "thread_ids": [],
-      "thread_count": 1,
-      "metrics": {
-        "likes": 35,
-        "reposts": 0,
-        "replies": 1,
-        "quotes": 0,
-        "bookmarks": 0,
-        "views": 1100
-      },
-      "citations": 37
     },
     {
       "id": "1918365837683265630",
@@ -1803,6 +1803,34 @@
         "views": 584
       },
       "citations": 19
+    },
+    {
+      "id": "2130669689277985100",
+      "title": "wfh means I can speak to antigravity",
+      "text": "wfh means I can speak to antigravity",
+      "created_at": "2026-12-09T14:23:34Z",
+      "year": 2026,
+      "month": "Dec 2026",
+      "url": "https://x.com/vibespersecond/status/2130669689277985100",
+      "external_urls": [],
+      "category": "AI Commentary & Reflections",
+      "archetype": "Personal Reflection & Researcher Life",
+      "has_media": false,
+      "media_url": "",
+      "is_quote": false,
+      "coauthors": [],
+      "pinned": false,
+      "thread_ids": [],
+      "thread_count": 1,
+      "metrics": {
+        "likes": 16,
+        "reposts": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 300
+      },
+      "citations": 18
     },
     {
       "id": "2109593482549702702",
@@ -2555,34 +2583,6 @@
         "views": 286
       },
       "citations": 11
-    },
-    {
-      "id": "2130669689277985100",
-      "title": "wfh means I can speak to antigravity",
-      "text": "wfh means I can speak to antigravity",
-      "created_at": "2026-12-09T14:23:34Z",
-      "year": 2026,
-      "month": "Dec 2026",
-      "url": "https://x.com/vibespersecond/status/2130669689277985100",
-      "external_urls": [],
-      "category": "AI Commentary & Reflections",
-      "archetype": "Personal Reflection & Researcher Life",
-      "has_media": false,
-      "media_url": "",
-      "is_quote": false,
-      "coauthors": [],
-      "pinned": false,
-      "thread_ids": [],
-      "thread_count": 1,
-      "metrics": {
-        "likes": 10,
-        "reposts": 0,
-        "replies": 0,
-        "quotes": 0,
-        "bookmarks": 0,
-        "views": 300
-      },
-      "citations": 10
     },
     {
       "id": "2119070347102478661",
