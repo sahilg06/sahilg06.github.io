@@ -19,7 +19,7 @@
     ],
     "citation_formula": "Likes + 2×Bookmarks + 3×Reposts + 2×Replies"
   },
-  "last_synced": "2026-12-10T14:42:09Z",
+  "last_synced": "2026-12-11T07:43:35Z",
   "tweets": [
     {
       "id": "2098413758154740039",
@@ -137,14 +137,14 @@
       "thread_ids": [],
       "thread_count": 1,
       "metrics": {
-        "likes": 795,
+        "likes": 796,
         "reposts": 0,
         "replies": 49,
         "quotes": 0,
         "bookmarks": 0,
         "views": 17410
       },
-      "citations": 893
+      "citations": 894
     },
     {
       "id": "1917985915458474258",
@@ -365,14 +365,14 @@
       "thread_ids": [],
       "thread_count": 1,
       "metrics": {
-        "likes": 120,
+        "likes": 119,
         "reposts": 3,
         "replies": 7,
         "quotes": 1,
         "bookmarks": 20,
         "views": 4474
       },
-      "citations": 185
+      "citations": 184
     },
     {
       "id": "1943952405315695087",
@@ -662,14 +662,14 @@
       "thread_ids": [],
       "thread_count": 1,
       "metrics": {
-        "likes": 65,
+        "likes": 64,
         "reposts": 0,
         "replies": 5,
         "quotes": 0,
         "bookmarks": 0,
         "views": 2170
       },
-      "citations": 75
+      "citations": 74
     },
     {
       "id": "2113917600656945294",
@@ -728,6 +728,34 @@
       "citations": 59
     },
     {
+      "id": "2130673107748995522",
+      "title": "Current wfh setup :)",
+      "text": "Current wfh setup :)",
+      "created_at": "2026-12-09T14:37:09Z",
+      "year": 2026,
+      "month": "Dec 2026",
+      "url": "https://x.com/vibespersecond/status/2130673107748995522",
+      "external_urls": [],
+      "category": "AI Commentary & Reflections",
+      "archetype": "Personal Reflection & Researcher Life",
+      "has_media": true,
+      "media_url": "https://pbs.twimg.com/media/HZGrqFMWwAIqLgZ.jpg",
+      "is_quote": false,
+      "coauthors": [],
+      "pinned": false,
+      "thread_ids": [],
+      "thread_count": 1,
+      "metrics": {
+        "likes": 53,
+        "reposts": 0,
+        "replies": 2,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 1100
+      },
+      "citations": 57
+    },
+    {
       "id": "2126698807190564980",
       "title": "London made me more independent in a couple of weeks than Bangalore did in a couple of years.",
       "text": "London made me more independent in a couple of weeks than Bangalore did in a couple of years.",
@@ -754,34 +782,6 @@
         "views": 1050
       },
       "citations": 55
-    },
-    {
-      "id": "2130673107748995522",
-      "title": "Current wfh setup :)",
-      "text": "Current wfh setup :)",
-      "created_at": "2026-12-09T14:37:09Z",
-      "year": 2026,
-      "month": "Dec 2026",
-      "url": "https://x.com/vibespersecond/status/2130673107748995522",
-      "external_urls": [],
-      "category": "AI Commentary & Reflections",
-      "archetype": "Personal Reflection & Researcher Life",
-      "has_media": true,
-      "media_url": "https://pbs.twimg.com/media/HZGrqFMWwAIqLgZ.jpg",
-      "is_quote": false,
-      "coauthors": [],
-      "pinned": false,
-      "thread_ids": [],
-      "thread_count": 1,
-      "metrics": {
-        "likes": 50,
-        "reposts": 0,
-        "replies": 2,
-        "quotes": 0,
-        "bookmarks": 0,
-        "views": 1100
-      },
-      "citations": 54
     },
     {
       "id": "1945592455274856757",
@@ -1251,14 +1251,14 @@
       "thread_ids": [],
       "thread_count": 1,
       "metrics": {
-        "likes": 25,
+        "likes": 24,
         "reposts": 0,
         "replies": 2,
         "quotes": 0,
         "bookmarks": 0,
         "views": 440
       },
-      "citations": 29
+      "citations": 28
     },
     {
       "id": "2114615054855553114",
@@ -2641,6 +2641,34 @@
       "citations": 10
     },
     {
+      "id": "2131040088922411220",
+      "title": "I don't need dollar bills to have fun tonight bc I need pounds",
+      "text": "I don't need dollar bills to have fun tonight bc I need pounds",
+      "created_at": "2026-12-10T14:55:24Z",
+      "year": 2026,
+      "month": "Dec 2026",
+      "url": "https://x.com/vibespersecond/status/2131040088922411220",
+      "external_urls": [],
+      "category": "AI Commentary & Reflections",
+      "archetype": "Personal Reflection & Researcher Life",
+      "has_media": false,
+      "media_url": "",
+      "is_quote": false,
+      "coauthors": [],
+      "pinned": false,
+      "thread_ids": [],
+      "thread_count": 1,
+      "metrics": {
+        "likes": 9,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 270
+      },
+      "citations": 9
+    },
+    {
       "id": "2126841552148598785",
       "title": "Neon is grilling me.",
       "text": "Neon is grilling me.",
@@ -2956,6 +2984,34 @@
         "views": 230
       },
       "citations": 9
+    },
+    {
+      "id": "2131176016202608844",
+      "title": "Neon said \"/goal accepted!\". So dozing off.",
+      "text": "Neon said \"/goal accepted!\". So dozing off.",
+      "created_at": "2026-12-10T23:55:32Z",
+      "year": 2026,
+      "month": "Dec 2026",
+      "url": "https://x.com/vibespersecond/status/2131176016202608844",
+      "external_urls": [],
+      "category": "Paper Releases & Conferences",
+      "archetype": "Research Milestone & Conference Update",
+      "has_media": false,
+      "media_url": "",
+      "is_quote": false,
+      "coauthors": [],
+      "pinned": false,
+      "thread_ids": [],
+      "thread_count": 1,
+      "metrics": {
+        "likes": 8,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 240
+      },
+      "citations": 8
     },
     {
       "id": "2128885391327473836",
