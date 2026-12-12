@@ -19,7 +19,7 @@
     ],
     "citation_formula": "Likes + 2×Bookmarks + 3×Reposts + 2×Replies"
   },
-  "last_synced": "2026-12-11T07:43:35Z",
+  "last_synced": "2026-12-12T02:41:08Z",
   "tweets": [
     {
       "id": "2098413758154740039",
@@ -137,14 +137,14 @@
       "thread_ids": [],
       "thread_count": 1,
       "metrics": {
-        "likes": 796,
+        "likes": 794,
         "reposts": 0,
         "replies": 49,
         "quotes": 0,
         "bookmarks": 0,
         "views": 17410
       },
-      "citations": 894
+      "citations": 892
     },
     {
       "id": "1917985915458474258",
@@ -247,14 +247,14 @@
       "thread_ids": [],
       "thread_count": 1,
       "metrics": {
-        "likes": 326,
+        "likes": 327,
         "reposts": 0,
         "replies": 2,
         "quotes": 0,
         "bookmarks": 0,
         "views": 1800
       },
-      "citations": 330
+      "citations": 331
     },
     {
       "id": "1888616302777974970",
@@ -700,6 +700,34 @@
       "citations": 73
     },
     {
+      "id": "2130673107748995522",
+      "title": "Current wfh setup :)",
+      "text": "Current wfh setup :)",
+      "created_at": "2026-12-09T14:37:09Z",
+      "year": 2026,
+      "month": "Dec 2026",
+      "url": "https://x.com/vibespersecond/status/2130673107748995522",
+      "external_urls": [],
+      "category": "AI Commentary & Reflections",
+      "archetype": "Personal Reflection & Researcher Life",
+      "has_media": true,
+      "media_url": "https://pbs.twimg.com/media/HZGrqFMWwAIqLgZ.jpg",
+      "is_quote": false,
+      "coauthors": [],
+      "pinned": false,
+      "thread_ids": [],
+      "thread_count": 1,
+      "metrics": {
+        "likes": 54,
+        "reposts": 0,
+        "replies": 3,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 1100
+      },
+      "citations": 60
+    },
+    {
       "id": "2124476801711784211",
       "title": "Pretty London Again",
       "text": "Pretty London Again",
@@ -726,34 +754,6 @@
         "views": 1580
       },
       "citations": 59
-    },
-    {
-      "id": "2130673107748995522",
-      "title": "Current wfh setup :)",
-      "text": "Current wfh setup :)",
-      "created_at": "2026-12-09T14:37:09Z",
-      "year": 2026,
-      "month": "Dec 2026",
-      "url": "https://x.com/vibespersecond/status/2130673107748995522",
-      "external_urls": [],
-      "category": "AI Commentary & Reflections",
-      "archetype": "Personal Reflection & Researcher Life",
-      "has_media": true,
-      "media_url": "https://pbs.twimg.com/media/HZGrqFMWwAIqLgZ.jpg",
-      "is_quote": false,
-      "coauthors": [],
-      "pinned": false,
-      "thread_ids": [],
-      "thread_count": 1,
-      "metrics": {
-        "likes": 53,
-        "reposts": 0,
-        "replies": 2,
-        "quotes": 0,
-        "bookmarks": 0,
-        "views": 1100
-      },
-      "citations": 57
     },
     {
       "id": "2126698807190564980",
@@ -2529,6 +2529,34 @@
       "citations": 12
     },
     {
+      "id": "2131176016202608844",
+      "title": "Neon said \"/goal accepted!\". So dozing off.",
+      "text": "Neon said \"/goal accepted!\". So dozing off.",
+      "created_at": "2026-12-10T23:55:32Z",
+      "year": 2026,
+      "month": "Dec 2026",
+      "url": "https://x.com/vibespersecond/status/2131176016202608844",
+      "external_urls": [],
+      "category": "Paper Releases & Conferences",
+      "archetype": "Research Milestone & Conference Update",
+      "has_media": false,
+      "media_url": "",
+      "is_quote": false,
+      "coauthors": [],
+      "pinned": false,
+      "thread_ids": [],
+      "thread_count": 1,
+      "metrics": {
+        "likes": 11,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 240
+      },
+      "citations": 11
+    },
+    {
       "id": "1962086656712036588",
       "title": "just a reminder, U and V in SVD are unitary matrices.",
       "text": "just a reminder, U and V in SVD are unitary matrices.",
@@ -2585,6 +2613,34 @@
       "citations": 11
     },
     {
+      "id": "2131040088922411220",
+      "title": "I don't need dollar bills to have fun tonight bc I need pounds",
+      "text": "I don't need dollar bills to have fun tonight bc I need pounds",
+      "created_at": "2026-12-10T14:55:24Z",
+      "year": 2026,
+      "month": "Dec 2026",
+      "url": "https://x.com/vibespersecond/status/2131040088922411220",
+      "external_urls": [],
+      "category": "AI Commentary & Reflections",
+      "archetype": "Personal Reflection & Researcher Life",
+      "has_media": false,
+      "media_url": "",
+      "is_quote": false,
+      "coauthors": [],
+      "pinned": false,
+      "thread_ids": [],
+      "thread_count": 1,
+      "metrics": {
+        "likes": 10,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 270
+      },
+      "citations": 10
+    },
+    {
       "id": "2119070347102478661",
       "title": "Video explanation of Anthropic's blog: The components of agent memory. Made using Gemini Argon in Antigravity.",
       "text": "Video explanation of Anthropic's blog: The components of agent memory. Made using Gemini Argon in Antigravity.",
@@ -2639,34 +2695,6 @@
         "views": 258
       },
       "citations": 10
-    },
-    {
-      "id": "2131040088922411220",
-      "title": "I don't need dollar bills to have fun tonight bc I need pounds",
-      "text": "I don't need dollar bills to have fun tonight bc I need pounds",
-      "created_at": "2026-12-10T14:55:24Z",
-      "year": 2026,
-      "month": "Dec 2026",
-      "url": "https://x.com/vibespersecond/status/2131040088922411220",
-      "external_urls": [],
-      "category": "AI Commentary & Reflections",
-      "archetype": "Personal Reflection & Researcher Life",
-      "has_media": false,
-      "media_url": "",
-      "is_quote": false,
-      "coauthors": [],
-      "pinned": false,
-      "thread_ids": [],
-      "thread_count": 1,
-      "metrics": {
-        "likes": 9,
-        "reposts": 0,
-        "replies": 0,
-        "quotes": 0,
-        "bookmarks": 0,
-        "views": 270
-      },
-      "citations": 9
     },
     {
       "id": "2126841552148598785",
@@ -2984,34 +3012,6 @@
         "views": 230
       },
       "citations": 9
-    },
-    {
-      "id": "2131176016202608844",
-      "title": "Neon said \"/goal accepted!\". So dozing off.",
-      "text": "Neon said \"/goal accepted!\". So dozing off.",
-      "created_at": "2026-12-10T23:55:32Z",
-      "year": 2026,
-      "month": "Dec 2026",
-      "url": "https://x.com/vibespersecond/status/2131176016202608844",
-      "external_urls": [],
-      "category": "Paper Releases & Conferences",
-      "archetype": "Research Milestone & Conference Update",
-      "has_media": false,
-      "media_url": "",
-      "is_quote": false,
-      "coauthors": [],
-      "pinned": false,
-      "thread_ids": [],
-      "thread_count": 1,
-      "metrics": {
-        "likes": 8,
-        "reposts": 0,
-        "replies": 0,
-        "quotes": 0,
-        "bookmarks": 0,
-        "views": 240
-      },
-      "citations": 8
     },
     {
       "id": "2128885391327473836",
@@ -4093,6 +4093,34 @@
         "views": 180
       },
       "citations": 6
+    },
+    {
+      "id": "2131395708968427874",
+      "title": "\"Got it — locked in\"",
+      "text": "\"Got it — locked in\"",
+      "created_at": "2026-12-11T14:28:31Z",
+      "year": 2026,
+      "month": "Dec 2026",
+      "url": "https://x.com/vibespersecond/status/2131395708968427874",
+      "external_urls": [],
+      "category": "AI Commentary & Reflections",
+      "archetype": "Personal Reflection & Researcher Life",
+      "has_media": false,
+      "media_url": "",
+      "is_quote": false,
+      "coauthors": [],
+      "pinned": false,
+      "thread_ids": [],
+      "thread_count": 1,
+      "metrics": {
+        "likes": 5,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 150
+      },
+      "citations": 5
     },
     {
       "id": "2129533263421079762",
