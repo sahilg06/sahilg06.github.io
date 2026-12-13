@@ -19,7 +19,7 @@
     ],
     "citation_formula": "Likes + 2×Bookmarks + 3×Reposts + 2×Replies"
   },
-  "last_synced": "2026-12-12T18:42:21Z",
+  "last_synced": "2026-12-13T09:13:09Z",
   "tweets": [
     {
       "id": "2098413758154740039",
@@ -137,14 +137,14 @@
       "thread_ids": [],
       "thread_count": 1,
       "metrics": {
-        "likes": 796,
+        "likes": 794,
         "reposts": 0,
         "replies": 49,
         "quotes": 0,
         "bookmarks": 0,
         "views": 17410
       },
-      "citations": 894
+      "citations": 892
     },
     {
       "id": "1917985915458474258",
@@ -2055,34 +2055,6 @@
       "citations": 15
     },
     {
-      "id": "2124875880988119060",
-      "title": "It's so easy to think about looping in continuous visual generative models.",
-      "text": "It's so easy to think about looping in continuous visual generative models.",
-      "created_at": "2026-11-23T14:41:02Z",
-      "year": 2026,
-      "month": "Nov 2026",
-      "url": "https://x.com/vibespersecond/status/2124875880988119060",
-      "external_urls": [],
-      "category": "Efficient ML & Generative Models",
-      "archetype": "Technical Deep-Dive / Paper Thread",
-      "has_media": false,
-      "media_url": "",
-      "is_quote": false,
-      "coauthors": [],
-      "pinned": false,
-      "thread_ids": [],
-      "thread_count": 1,
-      "metrics": {
-        "likes": 15,
-        "reposts": 0,
-        "replies": 0,
-        "quotes": 0,
-        "bookmarks": 0,
-        "views": 420
-      },
-      "citations": 15
-    },
-    {
       "id": "2121960377944592533",
       "title": "My first meal in london was from some place called \"chaiwala\" lol",
       "text": "My first meal in london was from some place called \"chaiwala\" lol",
@@ -2191,6 +2163,34 @@
         "quotes": 0,
         "bookmarks": 0,
         "views": 410
+      },
+      "citations": 14
+    },
+    {
+      "id": "2124875880988119060",
+      "title": "It's so easy to think about looping in continuous visual generative models.",
+      "text": "It's so easy to think about looping in continuous visual generative models.",
+      "created_at": "2026-11-23T14:41:02Z",
+      "year": 2026,
+      "month": "Nov 2026",
+      "url": "https://x.com/vibespersecond/status/2124875880988119060",
+      "external_urls": [],
+      "category": "Efficient ML & Generative Models",
+      "archetype": "Technical Deep-Dive / Paper Thread",
+      "has_media": false,
+      "media_url": "",
+      "is_quote": false,
+      "coauthors": [],
+      "pinned": false,
+      "thread_ids": [],
+      "thread_count": 1,
+      "metrics": {
+        "likes": 14,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 420
       },
       "citations": 14
     },
@@ -2529,34 +2529,6 @@
       "citations": 12
     },
     {
-      "id": "2131176016202608844",
-      "title": "Neon said \"/goal accepted!\". So dozing off.",
-      "text": "Neon said \"/goal accepted!\". So dozing off.",
-      "created_at": "2026-12-10T23:55:32Z",
-      "year": 2026,
-      "month": "Dec 2026",
-      "url": "https://x.com/vibespersecond/status/2131176016202608844",
-      "external_urls": [],
-      "category": "Paper Releases & Conferences",
-      "archetype": "Research Milestone & Conference Update",
-      "has_media": false,
-      "media_url": "",
-      "is_quote": false,
-      "coauthors": [],
-      "pinned": false,
-      "thread_ids": [],
-      "thread_count": 1,
-      "metrics": {
-        "likes": 11,
-        "reposts": 0,
-        "replies": 0,
-        "quotes": 0,
-        "bookmarks": 0,
-        "views": 240
-      },
-      "citations": 11
-    },
-    {
       "id": "2131040088922411220",
       "title": "I don't need dollar bills to have fun tonight bc I need pounds",
       "text": "I don't need dollar bills to have fun tonight bc I need pounds",
@@ -2639,6 +2611,34 @@
         "views": 286
       },
       "citations": 11
+    },
+    {
+      "id": "2131176016202608844",
+      "title": "Neon said \"/goal accepted!\". So dozing off.",
+      "text": "Neon said \"/goal accepted!\". So dozing off.",
+      "created_at": "2026-12-10T23:55:32Z",
+      "year": 2026,
+      "month": "Dec 2026",
+      "url": "https://x.com/vibespersecond/status/2131176016202608844",
+      "external_urls": [],
+      "category": "Paper Releases & Conferences",
+      "archetype": "Research Milestone & Conference Update",
+      "has_media": false,
+      "media_url": "",
+      "is_quote": false,
+      "coauthors": [],
+      "pinned": false,
+      "thread_ids": [],
+      "thread_count": 1,
+      "metrics": {
+        "likes": 10,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 240
+      },
+      "citations": 10
     },
     {
       "id": "2119070347102478661",
