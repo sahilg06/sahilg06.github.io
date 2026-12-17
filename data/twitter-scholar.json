@@ -19,7 +19,7 @@
     ],
     "citation_formula": "Likes + 2×Bookmarks + 3×Reposts + 2×Replies"
   },
-  "last_synced": "2026-12-16T19:32:57Z",
+  "last_synced": "2026-12-17T01:51:54Z",
   "tweets": [
     {
       "id": "2098413758154740039",
@@ -137,14 +137,14 @@
       "thread_ids": [],
       "thread_count": 1,
       "metrics": {
-        "likes": 794,
+        "likes": 795,
         "reposts": 0,
         "replies": 49,
         "quotes": 0,
         "bookmarks": 0,
         "views": 17410
       },
-      "citations": 892
+      "citations": 893
     },
     {
       "id": "1917985915458474258",
@@ -365,14 +365,14 @@
       "thread_ids": [],
       "thread_count": 1,
       "metrics": {
-        "likes": 119,
+        "likes": 121,
         "reposts": 3,
         "replies": 7,
         "quotes": 1,
         "bookmarks": 20,
         "views": 4474
       },
-      "citations": 184
+      "citations": 186
     },
     {
       "id": "1943952405315695087",
@@ -810,6 +810,34 @@
         "views": 1278
       },
       "citations": 53
+    },
+    {
+      "id": "2132995511535759428",
+      "title": "Deepmind parties are fun",
+      "text": "Deepmind parties are fun",
+      "created_at": "2026-12-16T00:25:33Z",
+      "year": 2026,
+      "month": "Dec 2026",
+      "url": "https://x.com/vibespersecond/status/2132995511535759428",
+      "external_urls": [],
+      "category": "AI Commentary & Reflections",
+      "archetype": "Personal Reflection & Researcher Life",
+      "has_media": true,
+      "media_url": "https://pbs.twimg.com/media/HZnsDOFWAAAFtre.jpg",
+      "is_quote": false,
+      "coauthors": [],
+      "pinned": false,
+      "thread_ids": [],
+      "thread_count": 1,
+      "metrics": {
+        "likes": 52,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 1560
+      },
+      "citations": 52
     },
     {
       "id": "2118633461389099170",
@@ -2367,6 +2395,34 @@
       "citations": 14
     },
     {
+      "id": "2132867255117427165",
+      "title": "Either I hit a late growth spurt, my posture finally improved, or there’s a \"London effect\" I didn't know…",
+      "text": "Either I hit a late growth spurt, my posture finally improved, or there’s a \"London effect\" I didn't know about lol. Doctor just measured me at 6'3\" (was 6'1\").",
+      "created_at": "2026-12-15T15:55:55Z",
+      "year": 2026,
+      "month": "Dec 2026",
+      "url": "https://x.com/vibespersecond/status/2132867255117427165",
+      "external_urls": [],
+      "category": "AI Commentary & Reflections",
+      "archetype": "Personal Reflection & Researcher Life",
+      "has_media": false,
+      "media_url": "",
+      "is_quote": false,
+      "coauthors": [],
+      "pinned": false,
+      "thread_ids": [],
+      "thread_count": 1,
+      "metrics": {
+        "likes": 13,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 390
+      },
+      "citations": 13
+    },
+    {
       "id": "2128861816319271325",
       "title": "what is more important? Agent memory's content or retrieval?",
       "text": "what is more important? Agent memory's content or retrieval?",
@@ -3385,6 +3441,34 @@
         "views": 202
       },
       "citations": 8
+    },
+    {
+      "id": "2132812585598697542",
+      "title": "Hard to admit your moat died while your metrics still look fine.",
+      "text": "Hard to admit your moat died while your metrics still look fine.",
+      "created_at": "2026-12-15T12:18:40Z",
+      "year": 2026,
+      "month": "Dec 2026",
+      "url": "https://x.com/vibespersecond/status/2132812585598697542",
+      "external_urls": [],
+      "category": "AI Commentary & Reflections",
+      "archetype": "Personal Reflection & Researcher Life",
+      "has_media": false,
+      "media_url": "",
+      "is_quote": false,
+      "coauthors": [],
+      "pinned": false,
+      "thread_ids": [],
+      "thread_count": 1,
+      "metrics": {
+        "likes": 7,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 210
+      },
+      "citations": 7
     },
     {
       "id": "2117327990979969360",
