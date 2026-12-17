@@ -19,7 +19,7 @@
     ],
     "citation_formula": "Likes + 2×Bookmarks + 3×Reposts + 2×Replies"
   },
-  "last_synced": "2026-12-17T01:51:54Z",
+  "last_synced": "2026-12-17T10:15:35Z",
   "tweets": [
     {
       "id": "2098413758154740039",
@@ -137,14 +137,14 @@
       "thread_ids": [],
       "thread_count": 1,
       "metrics": {
-        "likes": 795,
+        "likes": 794,
         "reposts": 0,
         "replies": 49,
         "quotes": 0,
         "bookmarks": 0,
         "views": 17410
       },
-      "citations": 893
+      "citations": 892
     },
     {
       "id": "1917985915458474258",
@@ -247,14 +247,14 @@
       "thread_ids": [],
       "thread_count": 1,
       "metrics": {
-        "likes": 326,
+        "likes": 325,
         "reposts": 0,
         "replies": 2,
         "quotes": 0,
         "bookmarks": 0,
         "views": 1800
       },
-      "citations": 330
+      "citations": 329
     },
     {
       "id": "1888616302777974970",
@@ -784,6 +784,34 @@
       "citations": 55
     },
     {
+      "id": "2132995511535759428",
+      "title": "Deepmind parties are fun",
+      "text": "Deepmind parties are fun",
+      "created_at": "2026-12-16T00:25:33Z",
+      "year": 2026,
+      "month": "Dec 2026",
+      "url": "https://x.com/vibespersecond/status/2132995511535759428",
+      "external_urls": [],
+      "category": "AI Commentary & Reflections",
+      "archetype": "Personal Reflection & Researcher Life",
+      "has_media": true,
+      "media_url": "https://pbs.twimg.com/media/HZnsDOFWAAAFtre.jpg",
+      "is_quote": false,
+      "coauthors": [],
+      "pinned": false,
+      "thread_ids": [],
+      "thread_count": 1,
+      "metrics": {
+        "likes": 53,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 1560
+      },
+      "citations": 53
+    },
+    {
       "id": "1945592455274856757",
       "title": "What do you see? I see swag-spree! — #ICML2025",
       "text": "What do you see? I see swag-spree!\n#ICML2025",
@@ -810,34 +838,6 @@
         "views": 1278
       },
       "citations": 53
-    },
-    {
-      "id": "2132995511535759428",
-      "title": "Deepmind parties are fun",
-      "text": "Deepmind parties are fun",
-      "created_at": "2026-12-16T00:25:33Z",
-      "year": 2026,
-      "month": "Dec 2026",
-      "url": "https://x.com/vibespersecond/status/2132995511535759428",
-      "external_urls": [],
-      "category": "AI Commentary & Reflections",
-      "archetype": "Personal Reflection & Researcher Life",
-      "has_media": true,
-      "media_url": "https://pbs.twimg.com/media/HZnsDOFWAAAFtre.jpg",
-      "is_quote": false,
-      "coauthors": [],
-      "pinned": false,
-      "thread_ids": [],
-      "thread_count": 1,
-      "metrics": {
-        "likes": 52,
-        "reposts": 0,
-        "replies": 0,
-        "quotes": 0,
-        "bookmarks": 0,
-        "views": 1560
-      },
-      "citations": 52
     },
     {
       "id": "2118633461389099170",
