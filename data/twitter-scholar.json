@@ -19,7 +19,7 @@
     ],
     "citation_formula": "Likes + 2×Bookmarks + 3×Reposts + 2×Replies"
   },
-  "last_synced": "2026-12-18T05:42:44Z",
+  "last_synced": "2026-12-18T13:09:16Z",
   "tweets": [
     {
       "id": "2098413758154740039",
@@ -137,14 +137,14 @@
       "thread_ids": [],
       "thread_count": 1,
       "metrics": {
-        "likes": 795,
+        "likes": 794,
         "reposts": 0,
         "replies": 49,
         "quotes": 0,
         "bookmarks": 0,
         "views": 17410
       },
-      "citations": 893
+      "citations": 892
     },
     {
       "id": "1917985915458474258",
@@ -247,14 +247,14 @@
       "thread_ids": [],
       "thread_count": 1,
       "metrics": {
-        "likes": 326,
+        "likes": 327,
         "reposts": 0,
         "replies": 2,
         "quotes": 0,
         "bookmarks": 0,
         "views": 1800
       },
-      "citations": 330
+      "citations": 331
     },
     {
       "id": "1888616302777974970",
@@ -1317,6 +1317,34 @@
       "citations": 28
     },
     {
+      "id": "2133574391305027928",
+      "title": "Neon says \"Say the word\", should I?",
+      "text": "Neon says \"Say the word\", should I?",
+      "created_at": "2026-12-17T14:45:49Z",
+      "year": 2026,
+      "month": "Dec 2026",
+      "url": "https://x.com/vibespersecond/status/2133574391305027928",
+      "external_urls": [],
+      "category": "AI Commentary & Reflections",
+      "archetype": "Personal Reflection & Researcher Life",
+      "has_media": false,
+      "media_url": "",
+      "is_quote": false,
+      "coauthors": [],
+      "pinned": false,
+      "thread_ids": [],
+      "thread_count": 1,
+      "metrics": {
+        "likes": 19,
+        "reposts": 0,
+        "replies": 3,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 720
+      },
+      "citations": 25
+    },
+    {
       "id": "2111399887309070773",
       "title": "Don't even look at any other model for creative writing with that human touch. Just use Gemini Argon.",
       "text": "Don't even look at any other model for creative writing with that human touch. Just use Gemini Argon.",
@@ -1831,6 +1859,34 @@
         "views": 584
       },
       "citations": 19
+    },
+    {
+      "id": "2133574985264640470",
+      "title": "2.25 years and same :)",
+      "text": "2.25 years and same :)",
+      "created_at": "2026-12-17T14:48:11Z",
+      "year": 2026,
+      "month": "Dec 2026",
+      "url": "https://x.com/vibespersecond/status/2133574985264640470",
+      "external_urls": [],
+      "category": "AI Commentary & Reflections",
+      "archetype": "Personal Reflection & Researcher Life",
+      "has_media": false,
+      "media_url": "",
+      "is_quote": false,
+      "coauthors": [],
+      "pinned": false,
+      "thread_ids": [],
+      "thread_count": 1,
+      "metrics": {
+        "likes": 16,
+        "reposts": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 530
+      },
+      "citations": 18
     },
     {
       "id": "2130669689277985100",
