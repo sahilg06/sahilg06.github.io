@@ -4,8 +4,8 @@
     "handle": "@vibespersecond",
     "affiliation": "ML Researcher · ex-Google DeepMind (Veo, Gemini), Adobe Research · IIT Roorkee",
     "verified_domain": "sahilg06.github.io",
-    "followers": 2548,
-    "following": 641,
+    "followers": 2570,
+    "following": 658,
     "joined": "Dec 2022",
     "avatar": "./img/sahil_goyal.png",
     "x_url": "https://x.com/vibespersecond",
@@ -19,7 +19,7 @@
     ],
     "citation_formula": "Likes + 2×Bookmarks + 3×Reposts + 2×Replies"
   },
-  "last_synced": "2026-12-18T19:54:53Z",
+  "last_synced": "2026-12-22T19:31:03Z",
   "tweets": [
     {
       "id": "2098413758154740039",
@@ -167,14 +167,14 @@
       "thread_ids": [],
       "thread_count": 1,
       "metrics": {
-        "likes": 551,
+        "likes": 549,
         "reposts": 12,
         "replies": 12,
         "quotes": 3,
         "bookmarks": 92,
         "views": 48796
       },
-      "citations": 801
+      "citations": 799
     },
     {
       "id": "2105209665521139835",
@@ -281,14 +281,14 @@
       "thread_ids": [],
       "thread_count": 1,
       "metrics": {
-        "likes": 82,
+        "likes": 81,
         "reposts": 14,
         "replies": 9,
         "quotes": 7,
         "bookmarks": 71,
         "views": 19345
       },
-      "citations": 298
+      "citations": 297
     },
     {
       "id": "1945185100947448088",
@@ -309,14 +309,14 @@
       "thread_ids": [],
       "thread_count": 1,
       "metrics": {
-        "likes": 182,
+        "likes": 183,
         "reposts": 2,
         "replies": 3,
         "quotes": 0,
         "bookmarks": 28,
-        "views": 5726
+        "views": 5754
       },
-      "citations": 250
+      "citations": 251
     },
     {
       "id": "2086456634545754291",
@@ -365,14 +365,14 @@
       "thread_ids": [],
       "thread_count": 1,
       "metrics": {
-        "likes": 121,
+        "likes": 122,
         "reposts": 3,
         "replies": 7,
         "quotes": 1,
-        "bookmarks": 20,
-        "views": 4474
+        "bookmarks": 21,
+        "views": 4586
       },
-      "citations": 186
+      "citations": 189
     },
     {
       "id": "1943952405315695087",
@@ -401,14 +401,14 @@
       "thread_ids": [],
       "thread_count": 1,
       "metrics": {
-        "likes": 84,
+        "likes": 83,
         "reposts": 11,
         "replies": 1,
         "quotes": 3,
         "bookmarks": 25,
         "views": 4422
       },
-      "citations": 175
+      "citations": 174
     },
     {
       "id": "2114998925736476778",
